@@ -1,0 +1,11 @@
+
+{
+  "name": "skyguardian-api",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.18.2",
+    "winston": "^3.10.0",
+    "helmet": "^7.0.0",
+    "jsonwebtoken": "^9.0.0"
+  }
+}

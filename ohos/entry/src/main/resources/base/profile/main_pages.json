@@ -1,0 +1,8 @@
+
+{
+  "src": [
+    "pages/LoginPage",
+    "pages/Index",
+    "pages/NativeLogViewer"
+  ]
+}

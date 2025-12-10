@@ -1,0 +1,7 @@
+{
+  "name": "sky space-20251209",
+  "description": "A professional Ground Control Station (GCS) for Dayu200 RK3588 autonomous drones. Integrates BeiDou (BDS-3) navigation, PX4 flight control, and AI diagnostics on OpenHarmony.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
